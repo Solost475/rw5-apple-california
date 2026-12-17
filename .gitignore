@@ -1,0 +1,21 @@
+# Third-party downloaded compilers, fonts, and reference repos (fetched via scripts/fetch_assets.py)
+vendor/
+
+# Generated intermediate EasyFace project files & build scratch directories
+project/
+build/
+rw5_three_disk/
+4}
+
+# Local personal reference photos (never commit)
+scripts/ref_watch_crop.png
+scripts/compare_vs_ref.png
+scripts/official_ref.jpg
+
+# Python / OS artifacts
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
